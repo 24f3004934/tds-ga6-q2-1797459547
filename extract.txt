@@ -1,0 +1,6 @@
+import json
+import requests
+from bs4 import BeautifulSoup
+
+# Open the chart page, extract exact revenue from the interactive chart element, 
+# format as assignment ID and date-to-integer mappings, and output report.json.
